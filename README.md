@@ -87,7 +87,7 @@ void sfhip_tcp_socket_closed( sfhip * hip, int sockno );
 ## Setup
 
 ```
-sudo apt-get install bridge-utils build-essential gcc-14-riscv64-linux-gnu
+sudo apt-get install bridge-utils build-essential gcc-14-riscv64-linux-gnu zlib1g-dev
 ```
 
 `gcc-14-riscv64-linux-gnu` is only for size testing.
